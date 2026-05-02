@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "buildCommand": "pnpm run build:client",
+  "outputDirectory": "dist/spa",
+  "functions": {
+    "api/index.ts": {
+      "includeFiles": "server/**"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
